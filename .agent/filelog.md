@@ -17,3 +17,6 @@ Record of agent file operations for self-check.
 - Marked plan item 3 checked off in `.agent/impllog.md`.
 - Initialized git repo, set `origin`, committed `288faf0`, pushed to `origin/main` for plan item 4.
 - Recorded plan item 4 in `.agent/impllog.md`.
+- Appended plan item 4 to `CHANGELOG.md` after owner checkoff.
+- Marked plan item 4 checked off in `.agent/impllog.md`.
+- Committed and pushed final plan checklist and changelog updates.

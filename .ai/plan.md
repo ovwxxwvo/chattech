@@ -9,8 +9,7 @@ The AI agent shall consult this document and must not modify it.
 - [x] Initialize Python virtual environment with uv  
   - list related dir or file  
   - run verification commands to confirm readiness.  
-
-- [ ] Initialize the git repo, after extracting SSH addr from `.ai/readme.md` repo section.  
+- [x] Initialize the git repo, after extracting SSH addr from `.ai/readme.md` repo section.  
   - list related dir or file  
   - run verification commands to confirm readiness.  
 
