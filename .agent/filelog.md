@@ -57,3 +57,5 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:48 Verified `wyoming-faster-whisper` describe and transcription with `.tmp/test_wyoming_stt.py`; stopped the service and released port `10300`.
 - 2026-12-20 00:49 Appended plan item "Start and test wyoming-faster-whisper service" to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 00:49 Marked plan item "Start and test wyoming-faster-whisper service" checked off in `.agent/impllog.md`.
+- 2026-12-20 00:50 Created `.tmp/test_wyoming_tts.py` and started `wyoming-piper` with the prepared voice, writing `.tmp/piper.log` and `.tmp/piper.pid`.
+- 2026-12-20 00:52 Verified `wyoming-piper` describe and synthesis with `.tmp/test_wyoming_tts.py`; generated `.tmp/wyoming-piper-output.wav`, confirmed transcript content, stopped the service, and released port `10200`.
