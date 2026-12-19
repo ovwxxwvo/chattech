@@ -19,3 +19,4 @@ All notable changes to this project will be documented in this file.
 - Updated `AGENTS.md` to align with `AI.md` and `.ai/rule.md`.
 - Reformatted `.agent/filelog.md` and `.agent/impllog.md` to timestamped entries.
 - Reformatted `CATALOG.md` to Docs Map tree-style format.
+- Aligned agent-maintained documentation and logs with `AI.md` requirements.

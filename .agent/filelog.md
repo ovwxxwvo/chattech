@@ -28,3 +28,5 @@ Record of agent file operations for self-check.
 - 2026-12-19 20:53 Updated `AGENTS.md` to align with `AI.md` and `.ai/rule.md`.
 - 2026-12-19 20:53 Updated `CHANGELOG.md` with non-plan project changes.
 - 2026-12-19 20:53 Verified modified files with `cat` for plan item 5.
+- 2026-12-19 20:55 Appended plan item 5 to `CHANGELOG.md` after owner checkoff.
+- 2026-12-19 20:55 Marked plan item 5 checked off in `.agent/impllog.md`.
