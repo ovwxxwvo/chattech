@@ -20,3 +20,5 @@ Record of agent file operations for self-check.
 - Appended plan item 4 to `CHANGELOG.md` after owner checkoff.
 - Marked plan item 4 checked off in `.agent/impllog.md`.
 - Committed and pushed final plan checklist and changelog updates.
+- Created `README.md` aligned with `.ai/readme.md`.
+- Created `CATALOG.md` aligned with `.ai/tree.md` and actual project files.
