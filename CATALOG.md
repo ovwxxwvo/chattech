@@ -26,6 +26,7 @@
 ├── CATALOG.md              # Project file catalog  
 ├── CHANGELOG.md            # Implemented plan items and changed project items  
 ├── clipboard_reader.py     # Read clipboard text via available system clipboard commands  
+├── hotkey_listener.py      # Start a global hotkey listener callback  
 ├── config.toml             # Store chattech main configuration  
 ├── config_loader.py        # Load chattech configuration  
 ├── LICENSE                 # MIT license  

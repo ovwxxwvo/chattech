@@ -19,6 +19,7 @@ All notable changes to this project will be documented in this file.
 - Started and tested `wyoming-faster-whisper` service.
 - Started and tested `wyoming-piper` service.
 - Implemented clipboard read function.
+- Implemented global hotkey listener.
 
 ### Changed
 

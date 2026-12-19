@@ -66,3 +66,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 01:10 Verified `clipboard_reader.py` with `py_compile` and controlled command-path tests; recorded live `wl-paste` Wayland environment limitation in this session.
 - 2026-12-20 01:11 Appended plan item "Implement clipboard read function" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 01:11 Marked plan item "Implement clipboard read function" checked off in `.agent/impllog.md`.
+- 2026-12-20 01:16 Installed `pynput==1.8.2` and dependencies into `.venv`.
+- 2026-12-20 01:16 Created `hotkey_listener.py` implementing global hotkey listener startup.
+- 2026-12-20 01:16 Verified `hotkey_listener.py` with `py_compile` and stubbed `pynput` listener test; recorded live X display connection limitation in this session.
+- 2026-12-20 01:19 Appended plan item "Implement global hotkey listener" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 01:19 Marked plan item "Implement global hotkey listener" checked off in `.agent/impllog.md`.
