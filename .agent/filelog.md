@@ -55,3 +55,5 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:44 Marked plan item "Prepare faster-whisper small model, piper en_GB-southern_english_female-low voice" checked off in `.agent/impllog.md`.
 - 2026-12-20 00:48 Started `wyoming-faster-whisper` with the prepared `small-int8` model and wrote `.tmp/faster-whisper.log` and `.tmp/faster-whisper.pid`.
 - 2026-12-20 00:48 Verified `wyoming-faster-whisper` describe and transcription with `.tmp/test_wyoming_stt.py`; stopped the service and released port `10300`.
+- 2026-12-20 00:49 Appended plan item "Start and test wyoming-faster-whisper service" to `CHANGELOG.md` after owner checkoff.
+- 2026-12-20 00:49 Marked plan item "Start and test wyoming-faster-whisper service" checked off in `.agent/impllog.md`.
