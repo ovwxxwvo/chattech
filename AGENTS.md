@@ -1,50 +1,28 @@
-## AGENTS.md  
-This file defines behavior rules for the AI agent.  
-The AI agent shall consult this document and must not modify it.  
+# AGENTS.md
 
-### Docs Map (Owner maintained)  
-  - setup.sh   # Set ownership and permission of project, it is a technical guardrail for AI  
-  - entry.sh   # CD to project dir and start AI agent  
-  - AGENTS.md  # Agent behavior rules   , consults and must not modify  
-  - PLAN.md    # Task checklist         , consults and must not modify  
-  - CONFIG.md  # Configuration reference, consults and must not modify  
-  - README.md  # Public project overview, consults and must not modify  
+Persistent project guidance for AI agents working on chattech.
 
-### Docs Map (Agent maintained)  
-  - scripts.md         # Index for `./scripts`, describes each script for the agent to discover and select suitable scripts  
-  - implementation.md  # Tracks task items from PLAN.md, append before owner checkoff, use suitable layout freely  
-  - changelog.md       # Tracks task items from PLAN.md, append after owner checkoff, follow standard changelog format  
+## Authority
 
-### Text Rules  
-  - Add Chinese contextual notes for words beyond junior high school vocabulary.  
-  - Ignore stylistic syntax conventions in comments, such as optional hyphenation.  
-  - Report spelling mistakes in comments, and errors in code, config keys and variable names.  
+- Governing rules live in `AI.md`.
+- Owner-maintained files are consult-only: `AI.md`, `.ai/`, `setup.sh`, `entry.sh`.
+- Agent-maintained files: `AGENTS.md`, `.agent/`, `script/`, `.tmp/`, `README.md`, `CATALOG.md`, `CHANGELOG.md`.
 
-### File Rules  
-  - Treat file-operation permission denied as a technical guardrail for AI, do not investigate.  
-  - Manage all files freely except owner-maintained and read-only documents.  
+## Workflow
 
-### Struct Rules  
-  - Align project file structure with the planned layout in README; update accordingly when README changes.  
-  - Maintain configuration files following relevant reference materials and project needs.  
-  - Adopt the configuration schema from reference materials as the canonical schema.  
-  - Put generated temporary scripts and runtime intermediate files inside `./.tmp`.  
-  - Place validated, reusable scripts inside `./scripts`.  
-  - Select candidates from `scripts.md` to locate scripts in `./scripts`.  
-  - Verify matched scripts before run; adjust or generate new ones if needed.  
+- Read all governing and reference documents before each task.
+- The current task is the topmost pending item in `.ai/plan.md`.
+- Keep one plan item in progress at a time.
+- Implement the item, run its test item, and record details in `.agent/impllog.md`.
+- Output the pending plan item exactly as written, plus implementation and verification results.
+- Wait for owner checkoff in `.ai/plan.md`, then append to `CHANGELOG.md` and advance.
 
-### Task Rules  
-  - Read all governing and reference documents at the start of every new task before taking action.  
-  - Solve document or config conflicts first, raise them and stop.  
-  - State intent clearly; never run shell commands silently without prior description.  
-  - List concise overview of intended actions before running shell commands.  
-  - List concise summary of resulting outcome after commands complete.  
+## Project Rules
 
-### Flow Rules  
-  - Mark a plan item as complete only after owner checkoff in plan.  
-  - Keep 1 active plan item in progress at the same time.  
-  - Check `.gitignore` before staging files, add new ignore rules when required.  
-  - Write meaningful, descriptive commit messages for every git commit.  
-  - Extract SSH addr from README repo section, then git init and set remote if repo is uninitialized.  
-  - Perform git add, git commit and git push after git init or owner checkoff in plan.  
-
+- Temp files go in `.tmp/`; reusable scripts go in `script/` and are indexed in `script/script.md`.
+- Follow `.ai/tree.md` for layout and `.ai/config.md` for configuration schema.
+- Generate code, scripts, and config without comments.
+- Check `.gitignore` before staging; write descriptive commit messages.
+- Extract the repository SSH address from `.ai/readme.md`.
+- Ignore permission denied errors on owner-maintained files.
+- Missing or extra files need no conflict report or consultation.

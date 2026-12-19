@@ -1,14 +1,7 @@
-# Runtime and intermediate files
 .tmp/
-
-# Python virtual environment
 .venv/
-
-# Python bytecode
 __pycache__/
 *.py[cod]
-
-# OS / logs / local secrets
-.DS_Store
 *.log
 .env
+.DS_Store
