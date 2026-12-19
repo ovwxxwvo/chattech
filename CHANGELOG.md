@@ -14,6 +14,7 @@ All notable changes to this project will be documented in this file.
 - Added `CATALOG.md` aligned with `.ai/tree.md` and actual project files.
 - Added `config.toml` and `config_loader.py` for model configuration.
 - Cloned `wyoming-faster-whisper` and `wyoming-piper` Wyoming service repositories.
+- Installed dependencies for `wyoming-faster-whisper` and `wyoming-piper`.
 
 ### Changed
 

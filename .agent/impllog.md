@@ -21,3 +21,4 @@ Tracks implementation of plan items from `.ai/plan.md`.
 - 2026-12-20 00:12 Owner checked off plan item "Clone wyoming-faster-whisper and wyoming-piper"; appended it to `CHANGELOG.md`.
 - 2026-12-20 00:12 Implemented plan item "Install dependencies for wyoming-faster-whisper and wyoming-piper": installed both cloned projects as editable packages into `.venv` with `uv pip install --python .venv/bin/python -e ./wyoming-faster-whisper -e ./wyoming-piper` (31 packages; includes `wyoming==1.12.0`, `faster-whisper==1.2.1`, `piper-tts==1.9.2`); test items listed `.venv/bin/wyoming-faster-whisper` and `.venv/bin/wyoming-piper`, verified both `--help` outputs and imports; self-test passed.
 - 2026-12-20 00:12 Awaiting owner checkoff of plan item "Install dependencies for wyoming-faster-whisper and wyoming-piper" in `.ai/plan.md`.
+- 2026-12-20 00:14 Owner checked off plan item "Install dependencies for wyoming-faster-whisper and wyoming-piper"; appended it to `CHANGELOG.md`.
