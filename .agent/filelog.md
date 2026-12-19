@@ -46,3 +46,7 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:12 Verified `.venv/bin/wyoming-faster-whisper`, `.venv/bin/wyoming-piper`, `--help`, and package imports for plan item 8.
 - 2026-12-20 00:14 Appended plan item 8 to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 00:14 Marked plan item 8 checked off in `.agent/impllog.md`.
+- 2026-12-20 00:40 Downloaded `rhasspy/faster-whisper-small-int8` into `/home/appdata/chattech/faster-whisper` and added local `tokenizer.json`.
+- 2026-12-20 00:40 Removed the old `base-int8` test cache from `/home/appdata/chattech/faster-whisper`.
+- 2026-12-20 00:40 Downloaded `en_GB-southern_english_female-low.onnx` and `en_GB-southern_english_female-low.onnx.json` into `/home/appdata/chattech/piper`.
+- 2026-12-20 00:40 Verified small-int8 offline model load, piper voice load, and catalog MD5 checksums for plan item "Prepare faster-whisper small model, piper en_GB-southern_english_female-low voice".
