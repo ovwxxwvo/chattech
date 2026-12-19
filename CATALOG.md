@@ -25,6 +25,7 @@
 ├── AI.md                   # Operation guidance and Docs Map  
 ├── CATALOG.md              # Project file catalog  
 ├── CHANGELOG.md            # Implemented plan items and changed project items  
+├── clipboard_reader.py     # Read clipboard text via available system clipboard commands  
 ├── config.toml             # Store chattech main configuration  
 ├── config_loader.py        # Load chattech configuration  
 ├── LICENSE                 # MIT license  

@@ -61,3 +61,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:52 Verified `wyoming-piper` describe and synthesis with `.tmp/test_wyoming_tts.py`; generated `.tmp/wyoming-piper-output.wav`, confirmed transcript content, stopped the service, and released port `10200`.
 - 2026-12-20 01:03 Appended plan item "Start and test wyoming-piper service" to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 01:03 Marked plan item "Start and test wyoming-piper service" checked off in `.agent/impllog.md`.
+- 2026-12-20 01:10 Created `clipboard_reader.py` implementing clipboard read function.
+- 2026-12-20 01:10 Created temporary `.tmp/fake-clipboard-bin/` scripts for clipboard read verification.
+- 2026-12-20 01:10 Verified `clipboard_reader.py` with `py_compile` and controlled command-path tests; recorded live `wl-paste` Wayland environment limitation in this session.
+- 2026-12-20 01:11 Appended plan item "Implement clipboard read function" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 01:11 Marked plan item "Implement clipboard read function" checked off in `.agent/impllog.md`.
