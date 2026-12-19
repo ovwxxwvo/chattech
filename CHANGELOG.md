@@ -6,7 +6,16 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
-- Create `./.tmp` for runtime scripts and intermediate files.
-- Create and append required entries to `.gitignore`, such as `.tmp/` and `.venv/`.
-- Initialize Python virtual environment with uv.
-- Initialize the git repo, after extracting SSH addr from `.ai/readme.md` repo section.
+- Created `./.tmp` for runtime scripts and intermediate files.
+- Created and appended required entries to `.gitignore`, such as `.tmp/` and `.venv/`.
+- Initialized a Python virtual environment with uv.
+- Initialized the git repo after extracting SSH address from `.ai/readme.md` repo section.
+- Added `README.md` aligned with `.ai/readme.md`.
+- Added `CATALOG.md` aligned with `.ai/tree.md` and actual project files.
+
+### Changed
+
+- Removed duplicated structure section from `README.md`.
+- Updated `AGENTS.md` to align with `AI.md` and `.ai/rule.md`.
+- Reformatted `.agent/filelog.md` and `.agent/impllog.md` to timestamped entries.
+- Reformatted `CATALOG.md` to Docs Map tree-style format.
