@@ -31,3 +31,16 @@ Tracks implementation of plan items from `.ai/plan.md`.
   - Test items: `list related dir or file`; `run verification commands to confirm readiness.`
   - Command: `ls -ld .venv && ls -A .venv && .venv/bin/python --version`
   - Result: `.venv/` exists (mode `drwxr-sr-x`, owner `ai:coder`) with `bin`, `CACHEDIR.TAG`, `.gitignore`, `lib`, `lib64`, `pyvenv.cfg`; `.venv/bin/python --version` reports `Python 3.14.10`.
+
+## Initialize the git repo, after extracting SSH addr from `.ai/readme.md` repo section.
+
+- Status: implemented (awaiting owner checkoff in `.ai/plan.md`)
+- Actions:
+  - Extracted SSH address from `.ai/readme.md`: `git@github.com:ovwxxwvo/chattech.git`.
+  - Initialized git repository on branch `main` and set `origin`.
+  - Fetched existing `origin/main` history, staged restructure while excluding permission-guarded `setup.sh` and `entry.sh`.
+  - Committed and pushed to `origin/main`.
+- Verification:
+  - Test items: `list related dir or file`; `run verification commands to confirm readiness.`
+  - Commands: `git status --short --branch`, `git remote -v`, `git log -1 --oneline`, `git ls-files`
+  - Result: branch `main...origin/main`; origin fetch/push `git@github.com:ovwxxwvo/chattech.git`; commit `288faf0 chore: restructure agent docs and initialize project environment`; tracked files listed; `entry.sh` and `setup.sh` remain untracked due permission guardrail.

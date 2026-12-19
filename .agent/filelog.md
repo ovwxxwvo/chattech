@@ -13,3 +13,7 @@ Record of agent file operations for self-check.
 - Marked plan item 2 checked off in `.agent/impllog.md`.
 - Ran `uv venv` and created `.venv` for plan item 3.
 - Verified `.venv` contents and Python version; recorded plan item 3 in `.agent/impllog.md`.
+- Appended plan item 3 to `CHANGELOG.md` after owner checkoff.
+- Marked plan item 3 checked off in `.agent/impllog.md`.
+- Initialized git repo, set `origin`, committed `288faf0`, pushed to `origin/main` for plan item 4.
+- Recorded plan item 4 in `.agent/impllog.md`.
