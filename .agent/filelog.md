@@ -36,3 +36,7 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:07 Verified `config.toml` and `config_loader.py` with `ls` and the `.venv` Python loader test.
 - 2026-12-20 00:09 Appended plan item 6 to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 00:09 Marked plan item 6 checked off in `.agent/impllog.md`.
+- 2026-12-20 00:09 Cloned `wyoming-faster-whisper` and `wyoming-piper` from their OHF repositories.
+- 2026-12-20 00:09 Added the cloned service directories to `.gitignore`.
+- 2026-12-20 00:09 Updated `CATALOG.md` to list the cloned services as actual files.
+- 2026-12-20 00:09 Verified both cloned repositories and their `pyproject.toml` files.

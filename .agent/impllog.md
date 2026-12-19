@@ -16,3 +16,5 @@ Tracks implementation of plan items from `.ai/plan.md`.
 - 2026-12-20 00:07 Implemented plan item "Create config.toml and config loader": created `config.toml` with `[models]` keys from `.ai/config.md`, created `config_loader.py` with `ModelConfig` and `load_config()`, and updated `CATALOG.md`; test items listed related files and confirmed the loader returns `root_dir=/home/appdata/chattech`, `stt_name=faster-whisper`, `tts_name=piper`; self-test passed.
 - 2026-12-20 00:07 Awaiting owner checkoff of plan item "Create config.toml and config loader" in `.ai/plan.md`.
 - 2026-12-20 00:09 Owner checked off plan item "Create config.toml and config loader"; appended it to `CHANGELOG.md`.
+- 2026-12-20 00:09 Implemented plan item "Clone wyoming-faster-whisper and wyoming-piper": cloned `wyoming-faster-whisper` at `84d59dd` and `wyoming-piper` at `97a546e`, added both to `.gitignore`, and updated `CATALOG.md`; test items listed the cloned directories and verified both repositories contain `.git` and `pyproject.toml`; self-test passed.
+- 2026-12-20 00:09 Awaiting owner checkoff of plan item "Clone wyoming-faster-whisper and wyoming-piper" in `.ai/plan.md`.
