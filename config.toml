@@ -1,0 +1,4 @@
+[models]
+root_dir = "/home/appdata/chattech"
+stt_name = "faster-whisper"
+tts_name = "piper"

@@ -30,3 +30,7 @@ Record of agent file operations for self-check.
 - 2026-12-19 20:53 Verified modified files with `cat` for plan item 5.
 - 2026-12-19 20:55 Appended plan item 5 to `CHANGELOG.md` after owner checkoff.
 - 2026-12-19 20:55 Marked plan item 5 checked off in `.agent/impllog.md`.
+- 2026-12-20 00:07 Created `config.toml` from the `.ai/config.md` schema without comments.
+- 2026-12-20 00:07 Created `config_loader.py` with `ModelConfig` and `load_config()`.
+- 2026-12-20 00:07 Updated `CATALOG.md` for the new actual project files.
+- 2026-12-20 00:07 Verified `config.toml` and `config_loader.py` with `ls` and the `.venv` Python loader test.
