@@ -22,3 +22,4 @@ Record of agent file operations for self-check.
 - Committed and pushed final plan checklist and changelog updates.
 - Created `README.md` aligned with `.ai/readme.md`.
 - Created `CATALOG.md` aligned with `.ai/tree.md` and actual project files.
+- Removed duplicated structure section from `README.md` to align with `.ai/readme.md`.

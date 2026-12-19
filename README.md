@@ -28,17 +28,6 @@ chattech is a hotkey|clipboard|voice bridge for AI agents.
   - wyoming-faster-whisper: `https://github.com/OHF-Voice/wyoming-faster-whisper`  
   - wyoming-piper: `https://github.com/OHF-Voice/wyoming-piper`  
 
-### Structure  
-```bash  
-.\  
-├── wyoming-faster-whisper/ # STT service  
-├── wyoming-piper/          # TTS service  
-├── install.sh     # Install Python dependencies from requirements.txt and clone external Wyoming service repositories  
-├── config.toml    # Store chattech main configuration  
-```  
-
-Actual project files are listed in `CATALOG.md`.  
-
 ### Installation  
   Clone the repository, enter the project directory, and run the installation script.  
 ```bash  
