@@ -51,3 +51,5 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:40 Downloaded `en_GB-southern_english_female-low.onnx` and `en_GB-southern_english_female-low.onnx.json` into `/home/appdata/chattech/piper`.
 - 2026-12-20 00:40 Verified small-int8 offline model load, piper voice load, and catalog MD5 checksums for plan item "Prepare faster-whisper small model, piper en_GB-southern_english_female-low voice".
 - 2026-12-20 00:43 Generated `.tmp/piper-sample.wav` for voice playback check; direct playback from `ai` account blocked by audio permissions.
+- 2026-12-20 00:44 Appended plan item "Prepare faster-whisper small model, piper en_GB-southern_english_female-low voice" to `CHANGELOG.md` after owner checkoff.
+- 2026-12-20 00:44 Marked plan item "Prepare faster-whisper small model, piper en_GB-southern_english_female-low voice" checked off in `.agent/impllog.md`.

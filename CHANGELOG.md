@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file.
 - Added `config.toml` and `config_loader.py` for model configuration.
 - Cloned `wyoming-faster-whisper` and `wyoming-piper` Wyoming service repositories.
 - Installed dependencies for `wyoming-faster-whisper` and `wyoming-piper`.
+- Prepared faster-whisper small model and piper `en_GB-southern_english_female-low` voice.
 
 ### Changed
 
