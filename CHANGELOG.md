@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 - Initialized the git repo after extracting SSH address from `.ai/readme.md` repo section.
 - Added `README.md` aligned with `.ai/readme.md`.
 - Added `CATALOG.md` aligned with `.ai/tree.md` and actual project files.
+- Added `config.toml` and `config_loader.py` for model configuration.
 
 ### Changed
 
