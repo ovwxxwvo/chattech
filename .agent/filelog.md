@@ -42,3 +42,5 @@ Record of agent file operations for self-check.
 - 2026-12-20 00:09 Verified both cloned repositories and their `pyproject.toml` files.
 - 2026-12-20 00:12 Appended plan item 7 to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 00:12 Marked plan item 7 checked off in `.agent/impllog.md`.
+- 2026-12-20 00:12 Installed dependencies for `wyoming-faster-whisper` and `wyoming-piper` into `.venv` with `uv pip install`.
+- 2026-12-20 00:12 Verified `.venv/bin/wyoming-faster-whisper`, `.venv/bin/wyoming-piper`, `--help`, and package imports for plan item 8.
