@@ -6,6 +6,7 @@ from pathlib import Path
 from audio_recorder import record_audio
 from clipboard_reader import read_clipboard
 from opencode_client import ask_opencode
+from text_sanitizer import sanitize_text_for_tts
 from wyoming_client import synthesize_text_sync, transcribe_wav_sync
 
 
@@ -90,8 +91,9 @@ def run_once(
         cwd=opencode_cwd,
         timeout=opencode_timeout,
     )
+    speech_text = sanitize_text_for_tts(answer_text)
     synthesize_text_sync(
-        answer_text,
+        speech_text,
         output_audio_path,
         host=tts_host,
         port=tts_port,
@@ -103,6 +105,7 @@ def run_once(
         "question_text": question_text,
         "prompt": prompt,
         "answer_text": answer_text,
+        "speech_text": speech_text,
         "input_audio_path": str(input_audio_path),
         "output_audio_path": str(output_audio_path),
     }

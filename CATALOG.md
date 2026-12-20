@@ -30,6 +30,7 @@
 ├── hotkey_listener.py      # Start a global hotkey listener callback  
 ├── wyoming_client.py       # Communicate with Wyoming STT/TTS services  
 ├── opencode_client.py      # Send prompts to OpenCode and return responses  
+├── text_sanitizer.py       # Sanitize model text before TTS playback  
 ├── workflow.py             # Orchestrate clipboard, STT, OpenCode, and TTS workflow  
 ├── config.toml             # Store chattech main configuration  
 ├── config_loader.py        # Load chattech configuration  

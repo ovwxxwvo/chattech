@@ -24,6 +24,7 @@ All notable changes to this project will be documented in this file.
 - Implemented Wyoming client for STT/TTS.
 - Implemented OpenCode API client.
 - Built end-to-end workflow orchestration.
+- Added text sanitizer for TTS.
 
 ### Changed
 

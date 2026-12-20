@@ -90,3 +90,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 10:13 Created `.tmp/test_workflow.py` and verified workflow orchestration with stubbed components.
 - 2026-12-20 10:14 Appended plan item "Build end-to-end workflow orchestration" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 10:14 Marked plan item "Build end-to-end workflow orchestration" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:15 Created `text_sanitizer.py` for TTS text sanitization.
+- 2026-12-20 10:15 Updated `workflow.py` to synthesize sanitized speech text.
+- 2026-12-20 10:15 Created `.tmp/test_text_sanitizer.py` and updated `.tmp/test_workflow.py` for sanitizer verification.
+- 2026-12-20 10:17 Appended plan item "Add text sanitizer for TTS" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 10:17 Marked plan item "Add text sanitizer for TTS" checked off in `.agent/impllog.md`.
