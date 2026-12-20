@@ -71,3 +71,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 01:16 Verified `hotkey_listener.py` with `py_compile` and stubbed `pynput` listener test; recorded live X display connection limitation in this session.
 - 2026-12-20 01:19 Appended plan item "Implement global hotkey listener" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 01:19 Marked plan item "Implement global hotkey listener" checked off in `.agent/impllog.md`.
+- 2026-12-20 09:51 Created `audio_recorder.py` implementing STT input audio recording.
+- 2026-12-20 09:51 Created temporary fake recorder scripts under `.tmp/` for audio recorder verification.
+- 2026-12-20 09:51 Verified `audio_recorder.py` with `py_compile` and controlled command-path tests; recorded live `arecord` host-audio limitation in this session.
+- 2026-12-20 09:53 Appended plan item "Implement audio recorder for STT input" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 09:53 Marked plan item "Implement audio recorder for STT input" checked off in `.agent/impllog.md`.
