@@ -25,6 +25,7 @@ All notable changes to this project will be documented in this file.
 - Implemented OpenCode API client.
 - Built end-to-end workflow orchestration.
 - Added text sanitizer for TTS.
+- Added error handling and timeout guards across workflow and clipboard reader.
 
 ### Changed
 

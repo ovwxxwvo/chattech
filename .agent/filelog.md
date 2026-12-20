@@ -95,3 +95,9 @@ Record of agent file operations for self-check.
 - 2026-12-20 10:15 Created `.tmp/test_text_sanitizer.py` and updated `.tmp/test_workflow.py` for sanitizer verification.
 - 2026-12-20 10:17 Appended plan item "Add text sanitizer for TTS" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 10:17 Marked plan item "Add text sanitizer for TTS" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:20 Updated `clipboard_reader.py` to add timeout and command error handling.
+- 2026-12-20 10:20 Updated `workflow.py` to add timeout parameters and stage-specific error handling.
+- 2026-12-20 10:20 Created `.tmp/test_timeout_guards.py` and updated `.tmp/test_workflow.py` for timeout/error verification.
+- 2026-12-20 10:20 Ran py_compile and regression/timeout guard tests for workflow, sanitizer, and Wyoming client.
+- 2026-12-20 10:23 Appended plan item "Add error handling and timeout guards" to `CHANGELOG.md` after owner checkoff.
+- 2026-12-20 10:23 Marked plan item "Add error handling and timeout guards" checked off in `.agent/impllog.md`.
