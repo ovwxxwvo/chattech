@@ -28,10 +28,11 @@
 ├── audio_recorder.py       # Record microphone audio to WAV for STT input  
 ├── clipboard_reader.py     # Read clipboard text via available system clipboard commands  
 ├── hotkey_listener.py      # Start a global hotkey listener callback  
+├── wyoming_client.py       # Communicate with Wyoming STT/TTS services  
 ├── config.toml             # Store chattech main configuration  
 ├── config_loader.py        # Load chattech configuration  
 ├── LICENSE                 # MIT license  
 ├── README.md               # Public project overview aligned with `.ai/readme.md`  
-├── entry.sh                # Changes project dir and starts AI agent  
+├── opencode.sh             # Changes project dir and starts AI agent  
 └── setup.sh                # Enforce ownership and permissions of project  
 ```  

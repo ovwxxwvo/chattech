@@ -21,9 +21,11 @@ All notable changes to this project will be documented in this file.
 - Implemented clipboard read function.
 - Implemented global hotkey listener.
 - Implemented audio recorder for STT input.
+- Implemented Wyoming client for STT/TTS.
 
 ### Changed
 
+- Aligned `AGENTS.md` and `CATALOG.md` to reference `opencode.sh`.
 - Removed duplicated structure section from `README.md`.
 - Updated `AGENTS.md` to align with `AI.md` and `.ai/rule.md`.
 - Reformatted `.agent/filelog.md` and `.agent/impllog.md` to timestamped entries.

@@ -76,3 +76,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 09:51 Verified `audio_recorder.py` with `py_compile` and controlled command-path tests; recorded live `arecord` host-audio limitation in this session.
 - 2026-12-20 09:53 Appended plan item "Implement audio recorder for STT input" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 09:53 Marked plan item "Implement audio recorder for STT input" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:03 Created `wyoming_client.py` implementing Wyoming STT/TTS client functions.
+- 2026-12-20 10:03 Updated `AGENTS.md` and `CATALOG.md` to reference `opencode.sh` instead of `entry.sh`.
+- 2026-12-20 10:03 Created `.tmp/test_wyoming_client_roundtrip.py` and verified Wyoming client round-trip against local fake ASR/TTS servers.
+- 2026-12-20 10:05 Appended plan item "Implement wyoming client for STT/TTS" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 10:05 Marked plan item "Implement wyoming client for STT/TTS" checked off in `.agent/impllog.md`.

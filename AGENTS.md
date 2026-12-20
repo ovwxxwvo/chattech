@@ -6,7 +6,7 @@ Persistent project guidance for AI agents working on chattech.
 
 - Operation guidance and Docs Map: `AI.md`.
 - Behavior rules: `.ai/rule.md`.
-- Owner-maintained files are consult-only and must not be modified: `AI.md`, `.ai/`, `setup.sh`, `entry.sh`.
+- Owner-maintained files are consult-only and must not be modified: `AI.md`, `.ai/`, `setup.sh`, `opencode.sh`.
 - Agent-maintained files: `AGENTS.md`, `.agent/`, `script/`, `.tmp/`, `CHANGELOG.md`, `CATALOG.md`, `README.md`.
 
 ## Workflow
