@@ -86,3 +86,7 @@ Record of agent file operations for self-check.
 - 2026-12-20 10:09 Verified `opencode_client.py` with py_compile, stubbed command tests, and a live `opencode run --format json` smoke test.
 - 2026-12-20 10:10 Appended plan item "Implement OpenCode API client" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 10:10 Marked plan item "Implement OpenCode API client" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:13 Created `workflow.py` implementing end-to-end workflow orchestration.
+- 2026-12-20 10:13 Created `.tmp/test_workflow.py` and verified workflow orchestration with stubbed components.
+- 2026-12-20 10:14 Appended plan item "Build end-to-end workflow orchestration" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 10:14 Marked plan item "Build end-to-end workflow orchestration" checked off in `.agent/impllog.md`.
