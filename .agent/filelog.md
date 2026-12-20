@@ -101,3 +101,9 @@ Record of agent file operations for self-check.
 - 2026-12-20 10:20 Ran py_compile and regression/timeout guard tests for workflow, sanitizer, and Wyoming client.
 - 2026-12-20 10:23 Appended plan item "Add error handling and timeout guards" to `CHANGELOG.md` after owner checkoff.
 - 2026-12-20 10:23 Marked plan item "Add error handling and timeout guards" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:43 Created `audio_player.py` for TTS audio playback.
+- 2026-12-20 10:43 Updated `workflow.py` to use shared audio playback module.
+- 2026-12-20 10:43 Created `.tmp/test_audio_player.py` and updated `.tmp/test_timeout_guards.py` for playback verification.
+- 2026-12-20 10:43 Ran playback smoke test using `.tmp/playback-smoke.wav`.
+- 2026-12-20 10:50 Appended plan item "Add TTS audio playback" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 10:50 Marked plan item "Add TTS audio playback" checked off in `.agent/impllog.md`.

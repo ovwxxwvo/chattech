@@ -26,6 +26,7 @@ All notable changes to this project will be documented in this file.
 - Built end-to-end workflow orchestration.
 - Added text sanitizer for TTS.
 - Added error handling and timeout guards across workflow and clipboard reader.
+- Added TTS audio playback.
 
 ### Changed
 

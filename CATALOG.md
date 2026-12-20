@@ -25,6 +25,7 @@
 ├── AI.md                   # Operation guidance and Docs Map  
 ├── CATALOG.md              # Project file catalog  
 ├── CHANGELOG.md            # Implemented plan items and changed project items  
+├── audio_player.py         # Play TTS output audio with local player fallback  
 ├── audio_recorder.py       # Record microphone audio to WAV for STT input  
 ├── clipboard_reader.py     # Read clipboard text via available system clipboard commands  
 ├── hotkey_listener.py      # Start a global hotkey listener callback  
