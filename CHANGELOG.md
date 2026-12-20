@@ -22,6 +22,7 @@ All notable changes to this project will be documented in this file.
 - Implemented global hotkey listener.
 - Implemented audio recorder for STT input.
 - Implemented Wyoming client for STT/TTS.
+- Implemented OpenCode API client.
 
 ### Changed
 

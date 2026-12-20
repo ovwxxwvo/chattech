@@ -29,6 +29,7 @@
 ├── clipboard_reader.py     # Read clipboard text via available system clipboard commands  
 ├── hotkey_listener.py      # Start a global hotkey listener callback  
 ├── wyoming_client.py       # Communicate with Wyoming STT/TTS services  
+├── opencode_client.py      # Send prompts to OpenCode and return responses  
 ├── config.toml             # Store chattech main configuration  
 ├── config_loader.py        # Load chattech configuration  
 ├── LICENSE                 # MIT license  

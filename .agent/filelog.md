@@ -81,3 +81,8 @@ Record of agent file operations for self-check.
 - 2026-12-20 10:03 Created `.tmp/test_wyoming_client_roundtrip.py` and verified Wyoming client round-trip against local fake ASR/TTS servers.
 - 2026-12-20 10:05 Appended plan item "Implement wyoming client for STT/TTS" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
 - 2026-12-20 10:05 Marked plan item "Implement wyoming client for STT/TTS" checked off in `.agent/impllog.md`.
+- 2026-12-20 10:09 Created `opencode_client.py` implementing OpenCode CLI client wrapper.
+- 2026-12-20 10:09 Created temporary `.tmp/fake-opencode` script for client verification.
+- 2026-12-20 10:09 Verified `opencode_client.py` with py_compile, stubbed command tests, and a live `opencode run --format json` smoke test.
+- 2026-12-20 10:10 Appended plan item "Implement OpenCode API client" to `CHANGELOG.md` and updated `CATALOG.md` after owner checkoff.
+- 2026-12-20 10:10 Marked plan item "Implement OpenCode API client" checked off in `.agent/impllog.md`.
